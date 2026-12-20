@@ -6,6 +6,7 @@
   "type": "module",
   "packageManager": "bun@1.5.0",
   "scripts": {
+    "check:lint": "bun lint",
     "check:types": "bun check",
     "check:fetch": "bun run --parallel bods flix megabus",
     "container": "bun run scripts/container.ts",
