@@ -1,0 +1,22 @@
+name: 2.2 - Run Lint Check
+
+on:
+  push:
+  workflow_dispatch:
+
+jobs:
+  Run-Lint-Check:
+    runs-on: ubuntu-slim
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+
+      - name: Set up Bun
+        uses: oven-sh/setup-bun@v2
+
+      - name: Install dependencies
+        run: bun install --frozen-lockfile
+
+      - name: Bun Lint
+        run: bun run check:lint
