@@ -1,4 +1,4 @@
-name: 2.2 - Run Lint Check
+name: 1.2 - Run Lint Check
 
 on:
   workflow_dispatch:
