@@ -1,4 +1,4 @@
-name: 1.2.2 - Deploy (repeat via API)
+name: 4.2.2 - Deploy (repeat via API)
 
 on:
   workflow_dispatch: 
