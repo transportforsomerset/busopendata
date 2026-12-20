@@ -1,4 +1,4 @@
-name: 2 - Run All Check
+name: 1 - Run All Check
 
 on:
   push:
