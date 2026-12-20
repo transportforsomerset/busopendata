@@ -1,4 +1,4 @@
-name: 2 - Run TypeScript Check
+name: 2.1 - Run TypeScript Check
 
 on:
   push:
